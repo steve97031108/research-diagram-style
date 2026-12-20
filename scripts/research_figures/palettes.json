@@ -1,0 +1,351 @@
+{
+  "A": {
+    "name": "蓝 · 淡紫 · 薄荷绿 · 杏橙",
+    "colors": [
+      "#609FD8",
+      "#9E96DC",
+      "#63C6A1",
+      "#EFB47A"
+    ],
+    "source": "科研配色参考组合"
+  },
+  "B": {
+    "name": "湖蓝 · 雾青 · 暖杏 · 奶油黄",
+    "colors": [
+      "#609FD8",
+      "#7ABBCF",
+      "#EDC3A1",
+      "#F6E7C6"
+    ],
+    "source": "科研配色参考组合"
+  },
+  "C": {
+    "name": "深蓝 · 浅蓝 · 珊瑚红 · 浅金",
+    "colors": [
+      "#045B98",
+      "#8DC4D9",
+      "#DA6D6D",
+      "#F1D492"
+    ],
+    "source": "科研配色参考组合"
+  },
+  "D": {
+    "name": "湖蓝 · 青蓝 · 柔橙 · 米白",
+    "colors": [
+      "#609FD8",
+      "#7FC6D3",
+      "#F7935A",
+      "#FFF0DC"
+    ],
+    "source": "科研配色参考组合"
+  },
+  "E": {
+    "name": "淡紫 · 灰粉紫 · 雾蓝 · 灰白",
+    "colors": [
+      "#9E96DC",
+      "#D7B3D5",
+      "#8CC2E0",
+      "#E6ECF2"
+    ],
+    "source": "科研配色参考组合"
+  },
+  "F": {
+    "name": "薄荷绿 · 深青 · 奶油黄 · 蓝灰",
+    "colors": [
+      "#63C6A1",
+      "#009391",
+      "#F6E7C6",
+      "#D7E1EB"
+    ],
+    "source": "科研配色参考组合"
+  },
+  "G": {
+    "name": "灰蓝 · 青绿 · 杏橙 · 粉紫",
+    "colors": [
+      "#8DA0CB",
+      "#66C2A5",
+      "#FC8D62",
+      "#E78AC3"
+    ],
+    "source": "ColorBrewer Set2 选色重排"
+  },
+  "H": {
+    "name": "钢蓝 · 草绿 · 橙色 · 灰紫",
+    "colors": [
+      "#4E79A7",
+      "#59A14F",
+      "#F28E2B",
+      "#B07AA1"
+    ],
+    "source": "Tableau 10 选色重排"
+  },
+  "deep": {
+    "name": "分区加深",
+    "source": "低饱和度调色",
+    "colors": [
+      "#6F8DA8",
+      "#9387A5",
+      "#7B9E8B",
+      "#779C9E",
+      "#B29476",
+      "#B4857F",
+      "#C2AB7E"
+    ],
+    "roles": {
+      "blue": "#6F8DA8",
+      "purple": "#9387A5",
+      "green": "#7B9E8B",
+      "cyan": "#779C9E",
+      "warm": "#B29476",
+      "coral": "#B4857F",
+      "cream": "#C2AB7E",
+      "ink": "#29333E",
+      "note": "#4F5B65",
+      "title": "#3E4E5E",
+      "bdark": "#34475A",
+      "pdark": "#463B52",
+      "gdark": "#304639",
+      "wdark": "#574533",
+      "rdark": "#5D403C",
+      "tdark": "#354E50",
+      "neutral": "#F4F6F8",
+      "border": "#BCC7D2"
+    }
+  },
+  "soft": {
+    "name": "低饱和浅色",
+    "source": "低饱和度调色",
+    "colors": [
+      "#819CB8",
+      "#AAA0BE",
+      "#8EAF9F",
+      "#99B1B5",
+      "#C5AA8D",
+      "#BD9690",
+      "#D5C6A4"
+    ],
+    "roles": {
+      "blue": "#819CB8",
+      "purple": "#AAA0BE",
+      "green": "#8EAF9F",
+      "cyan": "#99B1B5",
+      "warm": "#C5AA8D",
+      "coral": "#BD9690",
+      "cream": "#D5C6A4",
+      "ink": "#303947",
+      "note": "#58626D",
+      "title": "#47576B",
+      "bdark": "#364A60",
+      "pdark": "#4E425C",
+      "gdark": "#374F43",
+      "wdark": "#594735",
+      "rdark": "#604642",
+      "tdark": "#3E5556",
+      "neutral": "#F4F6F8",
+      "border": "#BCC7D2"
+    }
+  },
+  "card1": {
+    "name": "色卡 1",
+    "source": "用户色卡色块中心采样（JPEG 近似值）",
+    "colors": [
+      "#FEB9B4",
+      "#FCB479",
+      "#FDE8A5",
+      "#98DB98",
+      "#FFDDDC",
+      "#FEEAE3",
+      "#D4F4EF",
+      "#ADF6ED",
+      "#C5E1F9"
+    ]
+  },
+  "card2": {
+    "name": "色卡 2",
+    "source": "用户色卡色块中心采样（JPEG 近似值）",
+    "colors": [
+      "#F7CBCC",
+      "#EAEFF3",
+      "#E97671",
+      "#F29F92",
+      "#8CBABA",
+      "#FEEFD6"
+    ]
+  },
+  "card3": {
+    "name": "色卡 3",
+    "source": "用户色卡色块中心采样（JPEG 近似值）",
+    "colors": [
+      "#F86A46",
+      "#FC8A4E",
+      "#FCB05A",
+      "#FECF99",
+      "#FEF1E1",
+      "#E5F7F9",
+      "#ACDEE5",
+      "#76C8D6",
+      "#79A0C9",
+      "#717BBE"
+    ]
+  },
+  "card4": {
+    "name": "色卡 4",
+    "source": "用户色卡色块中心采样（JPEG 近似值）",
+    "colors": [
+      "#F9FAFE",
+      "#E2E5ED",
+      "#96C3DE",
+      "#E16C66",
+      "#025B9B",
+      "#F3CE84"
+    ]
+  },
+  "card5": {
+    "name": "色卡 5",
+    "source": "用户色卡色块中心采样（JPEG 近似值）",
+    "colors": [
+      "#FEB7D9",
+      "#FED1E8",
+      "#FDF0F9",
+      "#CBE0FD",
+      "#ADCFFD",
+      "#70B4FD"
+    ]
+  },
+  "card6": {
+    "name": "色卡 6",
+    "source": "用户色卡色块中心采样（JPEG 近似值）",
+    "colors": [
+      "#094D8C",
+      "#3B73A6",
+      "#658FB5",
+      "#B7C8DC",
+      "#D0E8E8",
+      "#E0E7EF",
+      "#F1D7D8",
+      "#E5B7B7",
+      "#D98F90",
+      "#A91F1F"
+    ]
+  },
+  "2a": {
+    "name": "2 色 · A",
+    "source": "第 7 张色卡 HEX 标签",
+    "colors": [
+      "#E7CACC",
+      "#B6CAE7"
+    ]
+  },
+  "2b": {
+    "name": "2 色 · B",
+    "source": "第 7 张色卡 HEX 标签",
+    "colors": [
+      "#CE4844",
+      "#2A73BA"
+    ]
+  },
+  "3a": {
+    "name": "3 色 · A",
+    "source": "第 7 张色卡 HEX 标签",
+    "colors": [
+      "#63C6A1",
+      "#9E96DC",
+      "#609FD8"
+    ]
+  },
+  "3b": {
+    "name": "3 色 · B",
+    "source": "第 7 张色卡 HEX 标签",
+    "colors": [
+      "#62B7A0",
+      "#EA9A99",
+      "#8CC2E0"
+    ]
+  },
+  "4a": {
+    "name": "4 色 · A",
+    "source": "第 7 张色卡 HEX 标签",
+    "colors": [
+      "#EEADAB",
+      "#8DB18D",
+      "#A5C7E0",
+      "#E8E0AD"
+    ]
+  },
+  "5a": {
+    "name": "5 色 · A",
+    "source": "第 7 张色卡 HEX 标签",
+    "colors": [
+      "#DADADA",
+      "#3F83A4",
+      "#6BAED3",
+      "#EDC3A1",
+      "#A53E34"
+    ]
+  },
+  "6a": {
+    "name": "6 色 · A",
+    "source": "第 7 张色卡 HEX 标签",
+    "colors": [
+      "#009391",
+      "#EFB47A",
+      "#B3A9ED",
+      "#C4E3F2",
+      "#F1BFDA",
+      "#DBDBDB"
+    ]
+  },
+  "6b": {
+    "name": "6 色 · B",
+    "source": "第 7 张色卡 HEX 标签",
+    "colors": [
+      "#525252",
+      "#F6847A",
+      "#F8B583",
+      "#4194C6",
+      "#CA87A7",
+      "#80A0CB"
+    ]
+  },
+  "7a": {
+    "name": "7 色 · A",
+    "source": "第 7 张色卡 HEX 标签",
+    "colors": [
+      "#F6E7C6",
+      "#CFDBCC",
+      "#ACBFE0",
+      "#D7B3D5",
+      "#F4C6C7",
+      "#7ABBCF",
+      "#C3C4C9"
+    ]
+  },
+  "8a": {
+    "name": "8 色 · A",
+    "source": "第 7 张色卡 HEX 标签",
+    "colors": [
+      "#C4C2C3",
+      "#D18B96",
+      "#7CD3A3",
+      "#ADDBE1",
+      "#FADBAD",
+      "#616566",
+      "#6A9DB9",
+      "#F8C7C5"
+    ]
+  },
+  "8b": {
+    "name": "8 色 · B",
+    "source": "第 7 张色卡 HEX 标签",
+    "colors": [
+      "#B0D5DB",
+      "#ACC3E5",
+      "#D7DAD8",
+      "#C05F60",
+      "#808080",
+      "#ED708C",
+      "#A1D3B8",
+      "#E5C9B9"
+    ]
+  }
+}

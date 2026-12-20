@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "research-figures"
+version = '1.1.0'
+license = {text = 'MIT'}
+requires-python = ">=3.10"
+dependencies = ["Pillow>=9.1"]
+
+[project.optional-dependencies]
+papers = ["PyMuPDF>=1.24"]
+plots = ["matplotlib>=3.6"]
+
+[project.scripts]
+research-figures = "research_figures.__main__:main"
+
+[tool.setuptools]
+packages = ["research_figures"]
+
+[tool.setuptools.package-data]
+research_figures = ["palettes.json"]
