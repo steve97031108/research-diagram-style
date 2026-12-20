@@ -1,4 +1,4 @@
-# Research Diagram Style · 科研绘图 Skill
+# 论文绘图助手
 
 从论文段落、实验数据或草图出发，规划图的结构、选择配色，并生成可编辑的科研插图。可作为 Codex Skill 使用，也可单独调用 Python 工具库。
 
